@@ -12,5 +12,5 @@ Moviesda Add-on for Streamio &amp; Nuvio
 - use the site link to install add-on
 
 ## Join
-https://philiphacker.in/whatsapp
-https://philiphacker.in/telegram
+- https://philiphacker.in/whatsapp
+- https://philiphacker.in/telegram
