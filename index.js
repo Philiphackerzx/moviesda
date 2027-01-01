@@ -13,7 +13,7 @@ const requestContext = new AsyncLocalStorage();
 const getRouter = require('stremio-addon-sdk/src/getRouter');
 
 const CONFIG_URL = 'local';
-const DEFAULT_DOMAIN = 'moviesda38.com';
+const DEFAULT_DOMAIN = 'moviesda39.com';
 const DEFAULT_DUBBED_DOMAIN = 'isaidubmovies.com';
 const GLOBAL_CONFIG = Object.freeze({
     domain: DEFAULT_DOMAIN,
